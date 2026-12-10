@@ -1,5 +1,5 @@
 {% set name = "pyrtcm" %}
-{% set version = "1.2.2" %}
+{% set version = "1.2.3" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/pyrtcm-{{ version }}.tar.gz
-  sha256: 623bdaf7968a403debd9e11267b6895502fcded2cfff7ce3ae3ebe961052adaa
+  sha256: 51a987fa801ad0edb98d18a598c5044781007c2650598af503fd645afc78139f
 build:
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv
@@ -21,7 +21,7 @@ requirements:
     - pip
   run:
     - python >={{ python_min }}
-    - pynmeagps >=1.2.0
+    - pynmeagps >=1.2.1
 
 test:
   imports:
