@@ -1,5 +1,5 @@
 {% set name = "pyrtcm" %}
-{% set version = "1.2.3" %}
+{% set version = "1.2.4" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/pyrtcm-{{ version }}.tar.gz
-  sha256: 51a987fa801ad0edb98d18a598c5044781007c2650598af503fd645afc78139f
+  sha256: 7ebbb0227aa3a000928806f6755d74c37aecb9b986354e6019cd024747e6827a
 build:
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv
